@@ -136,5 +136,9 @@ pnpm --filter @workspace/tagesschau-teleprompter run dev
 - **Terminal geöffnet lassen:** Solange die Anwendung läuft, muss das Terminal geöffnet bleiben.
 - **Anwendung beenden:** Drücke im Terminal CTRL + C. Dadurch wird die Anwendung gestoppt.
 - **Beim nächsten Start:** Du musst normalerweise nicht erneut pnpm install ausführen. Es reicht, den Projektordner im Terminal zu öffnen und den Startbefehl auszuführen.
+- **Diese Variante ist erstmals dauerhaft. Dadurch, dass ich dieses Projekt mit Replit AI erstellt habe, konnte ich es auch davor für maximal 30 Tage hosten kostenfrei. Es ist aber jetzt zurzeit geändert worden und ich kann gar nicht auf das Projekt zugreifen. ABER diese Repository bleibt dauerhaft öffentlich zum nutzen, wenn Sie es wieder brauchen. Nach einmal installieren sollte alles funktionieren.**
+
+## PROBLEM?
+- Schreiben Sie mich an per Schulmanager oder halt wenn ich von der Schule gehe, dann per Insta - "gr.orthodox".
 
 Viel Erfolg!
