@@ -98,7 +98,7 @@ Wenn alles funktioniert, erscheint im Terminal eine Meldung mit einer lokalen Ad
 
 http://localhost:3000
 
-Die genaue Adresse kann auch anders aussehen.
+Die genaue Adresse kann auch anders aussehen. (Genau steht es im Terminal)
 
 ## SCHRITT 6: Anwendung im Browser öffnen
 
