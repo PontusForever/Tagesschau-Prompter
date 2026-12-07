@@ -45,7 +45,7 @@ cd /Users/deinname/Desktop/mein-projekt
 
 Der Pfad sieht bei dir wahrscheinlich etwas anders aus.
 
-Jetzt befindest du dich im Projektordner!
+Notiz von mir: Sie können einfach den Finder öffnen, danach zum Projektordner gehen -> mit der rechten Maustaste auf den Ordner klicken, die ALT-TASTE gedrückt halten und ,,... als Pfadname kopieren" drücken. 
 
 ## SCHRITT 4: Node.js und pnpm überprüfen
 
